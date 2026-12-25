@@ -27,7 +27,8 @@ Atualmente em busca do meu **primeiro estágio em Desenvolvimento Web** a partir
 
 ## 📌 Projetos em Destaque
 
-### 📚 BookSpace
+### 📚 
+[BookSpace](https://github.com/hugoopen/bookspace)
 Aplicação web front-end de biblioteca digital desenvolvida para praticar manipulação de DOM, consumo de dados e lógica em JavaScript puro.
 - **Tecnologias:** HTML5, CSS3, JavaScript (ES6+) e Fetch API
 - **Destaques:** Alternância de tema escuro, filtro combinado (categoria + busca por título/autor), controle de empréstimo/devolução com contadores em tempo real e cadastro de novos livros com validação.
